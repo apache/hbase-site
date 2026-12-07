@@ -1,0 +1,1 @@
+import{j as s}from"./components-C0fn0eHj.js";import{L as e}from"./index-CsogOo6Y.js";const i=t=>{const o=(typeof t.to=="string"?t.to:t.to.pathname)?.startsWith("https://hbase.apache.org");return s.jsx(e,{reloadDocument:o,...t})};export{i as L};
